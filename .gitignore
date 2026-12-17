@@ -1,0 +1,15 @@
+# Never commit per-device settings or certificates.
+config.json
+**/config.json
+*.pem
+*.key
+.pio/
+build/
+*.bin
+*.elf
+*.map
+.vscode/
+.DS_Store
+
+# Local release preparation notes
+/PUBLIC_RELEASE_REVIEW.md

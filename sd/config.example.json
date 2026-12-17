@@ -1,0 +1,16 @@
+{
+  "wifi": {
+    "ssid": "YOUR_WIFI_SSID",
+    "password": "YOUR_WIFI_PASSWORD"
+  },
+  "proxmox": {
+    "base_url": "https://pve.example.com:8006",
+    "node": "pve",
+    "token_id": "monitor@pve!cyd",
+    "token_secret": "YOUR_API_TOKEN_SECRET"
+  },
+  "tls": {
+    "insecure": false
+  },
+  "refresh_seconds": 5
+}
